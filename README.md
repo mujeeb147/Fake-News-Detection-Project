@@ -41,8 +41,7 @@ Dataset preparation steps:
 ## 🛠 Technologies Used
 - Python  
 - Scikit-learn  
-- PyTorch  
-- Hugging Face Transformers  
+- PyTorch   
 - Pandas  
 - Matplotlib  
 
